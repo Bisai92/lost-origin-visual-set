@@ -12,7 +12,7 @@
     {
       "no": "001",
       "name": "Oddish",
-      "market": 1.19,
+      "market": 1.31,
       "rh": true,
       "owned": true,
       "key": "001R",
@@ -21,7 +21,7 @@
     {
       "no": "002",
       "name": "Gloom",
-      "market": 1.25,
+      "market": 2.0,
       "rh": false,
       "owned": true,
       "key": "002",
@@ -129,7 +129,7 @@
     {
       "no": "008",
       "name": "Beautifly",
-      "market": 1.34,
+      "market": 1.54,
       "rh": false,
       "owned": true,
       "key": "008",
@@ -174,7 +174,7 @@
     {
       "no": "010",
       "name": "Dustox",
-      "market": 0.36,
+      "market": 0.62,
       "rh": true,
       "owned": true,
       "key": "010R",
@@ -264,7 +264,7 @@
     {
       "no": "015",
       "name": "Roserade",
-      "market": 0.23,
+      "market": 0.22,
       "rh": true,
       "owned": true,
       "key": "015R",
@@ -282,7 +282,7 @@
     {
       "no": "016",
       "name": "Phantump",
-      "market": 0.36,
+      "market": 0.95,
       "rh": true,
       "owned": true,
       "key": "016R",
@@ -291,7 +291,7 @@
     {
       "no": "017",
       "name": "Trevenant",
-      "market": 0.32,
+      "market": 0.24,
       "rh": false,
       "owned": true,
       "key": "017",
@@ -300,7 +300,7 @@
     {
       "no": "017",
       "name": "Trevenant",
-      "market": 0.49,
+      "market": 0.57,
       "rh": true,
       "owned": true,
       "key": "017R",
@@ -309,7 +309,7 @@
     {
       "no": "018",
       "name": "Blipbug",
-      "market": 1.18,
+      "market": 1.29,
       "rh": false,
       "owned": true,
       "key": "018",
@@ -408,7 +408,7 @@
     {
       "no": "023",
       "name": "Torkoal",
-      "market": 0.72,
+      "market": 0.82,
       "rh": true,
       "owned": true,
       "key": "023R",
@@ -471,7 +471,7 @@
     {
       "no": "027",
       "name": "Delphox V",
-      "market": 1.87,
+      "market": 2.16,
       "rh": false,
       "owned": true,
       "key": "027",
@@ -552,7 +552,7 @@
     {
       "no": "032",
       "name": "Politoed",
-      "market": 1.42,
+      "market": 1.85,
       "rh": false,
       "owned": true,
       "key": "032",
@@ -669,7 +669,7 @@
     {
       "no": "038",
       "name": "Luvdisc",
-      "market": 1.25,
+      "market": 0.63,
       "rh": true,
       "owned": true,
       "key": "038R",
@@ -732,7 +732,7 @@
     {
       "no": "042",
       "name": "Snover",
-      "market": 0.16,
+      "market": 0.14,
       "rh": false,
       "owned": true,
       "key": "042",
@@ -768,7 +768,7 @@
     {
       "no": "044",
       "name": "Hisuian Basculin",
-      "market": 0.26,
+      "market": 0.42,
       "rh": false,
       "owned": true,
       "key": "044",
@@ -777,7 +777,7 @@
     {
       "no": "044",
       "name": "Hisuian Basculin",
-      "market": 0.47,
+      "market": 0.86,
       "rh": true,
       "owned": true,
       "key": "044R",
@@ -840,7 +840,7 @@
     {
       "no": "048",
       "name": "Kyurem V",
-      "market": 2.14,
+      "market": 2.08,
       "rh": false,
       "owned": true,
       "key": "048",
@@ -903,7 +903,7 @@
     {
       "no": "052",
       "name": "Pikachu",
-      "market": 10.1,
+      "market": 10.02,
       "rh": true,
       "owned": false,
       "key": "052R",
@@ -921,7 +921,7 @@
     {
       "no": "053",
       "name": "Raichu",
-      "market": 1.78,
+      "market": 1.64,
       "rh": true,
       "owned": true,
       "key": "053R",
@@ -1047,7 +1047,7 @@
     {
       "no": "062",
       "name": "Clefairy",
-      "market": 1.31,
+      "market": 1.52,
       "rh": false,
       "owned": true,
       "key": "062",
@@ -1056,7 +1056,7 @@
     {
       "no": "062",
       "name": "Clefairy",
-      "market": 1.78,
+      "market": 1.44,
       "rh": true,
       "owned": true,
       "key": "062R",
@@ -1065,7 +1065,7 @@
     {
       "no": "063",
       "name": "Clefable",
-      "market": 1.19,
+      "market": 1.45,
       "rh": false,
       "owned": true,
       "key": "063",
@@ -1083,7 +1083,7 @@
     {
       "no": "064",
       "name": "Gastly",
-      "market": 1.45,
+      "market": 1.42,
       "rh": false,
       "owned": true,
       "key": "064",
@@ -1245,7 +1245,7 @@
     {
       "no": "073",
       "name": "Banette",
-      "market": 0.72,
+      "market": 0.93,
       "rh": true,
       "owned": true,
       "key": "073R",
@@ -1272,7 +1272,7 @@
     {
       "no": "075",
       "name": "Hisuian Zorua",
-      "market": 0.93,
+      "market": 1.28,
       "rh": false,
       "owned": true,
       "key": "075",
@@ -1308,7 +1308,7 @@
     {
       "no": "077",
       "name": "Inkay",
-      "market": 0.17,
+      "market": 0.29,
       "rh": false,
       "owned": true,
       "key": "077",
@@ -1335,7 +1335,7 @@
     {
       "no": "078",
       "name": "Malamar",
-      "market": 1.35,
+      "market": 1.01,
       "rh": true,
       "owned": true,
       "key": "078R",
@@ -1344,7 +1344,7 @@
     {
       "no": "079",
       "name": "Comfey",
-      "market": 0.57,
+      "market": 0.88,
       "rh": false,
       "owned": true,
       "key": "079",
@@ -1425,7 +1425,7 @@
     {
       "no": "084",
       "name": "Hisuian Arcanine",
-      "market": 8.25,
+      "market": 7.17,
       "rh": false,
       "owned": true,
       "key": "084",
@@ -1443,7 +1443,7 @@
     {
       "no": "085",
       "name": "Poliwrath",
-      "market": 0.37,
+      "market": 0.36,
       "rh": false,
       "owned": true,
       "key": "085",
@@ -1452,7 +1452,7 @@
     {
       "no": "085",
       "name": "Poliwrath",
-      "market": 1.15,
+      "market": 1.42,
       "rh": true,
       "owned": true,
       "key": "085R",
@@ -1515,7 +1515,7 @@
     {
       "no": "089",
       "name": "Rhyhorn",
-      "market": 0.36,
+      "market": 0.29,
       "rh": false,
       "owned": true,
       "key": "089",
@@ -1533,7 +1533,7 @@
     {
       "no": "090",
       "name": "Rhydon",
-      "market": 0.24,
+      "market": 0.34,
       "rh": false,
       "owned": true,
       "key": "090",
@@ -1596,7 +1596,7 @@
     {
       "no": "094",
       "name": "Sudowoodo",
-      "market": 0.36,
+      "market": 0.72,
       "rh": true,
       "owned": true,
       "key": "094R",
@@ -1632,7 +1632,7 @@
     {
       "no": "096",
       "name": "Gliscor",
-      "market": 0.72,
+      "market": 0.79,
       "rh": true,
       "owned": true,
       "key": "096R",
@@ -1695,7 +1695,7 @@
     {
       "no": "100",
       "name": "Medicham",
-      "market": 0.3,
+      "market": 0.29,
       "rh": false,
       "owned": true,
       "key": "100",
@@ -1722,7 +1722,7 @@
     {
       "no": "101",
       "name": "Relicanth",
-      "market": 0.86,
+      "market": 1.01,
       "rh": true,
       "owned": true,
       "key": "101R",
@@ -1749,7 +1749,7 @@
     {
       "no": "103",
       "name": "Mienfoo",
-      "market": 0.14,
+      "market": 0.11,
       "rh": false,
       "owned": true,
       "key": "103",
@@ -1776,7 +1776,7 @@
     {
       "no": "104",
       "name": "Mienshao",
-      "market": 0.5,
+      "market": 0.39,
       "rh": true,
       "owned": true,
       "key": "104R",
@@ -1902,7 +1902,7 @@
     {
       "no": "111",
       "name": "Stonjourner",
-      "market": 0.72,
+      "market": 0.53,
       "rh": true,
       "owned": true,
       "key": "111R",
@@ -1920,7 +1920,7 @@
     {
       "no": "112",
       "name": "Spinarak",
-      "market": 0.3,
+      "market": 0.36,
       "rh": true,
       "owned": true,
       "key": "112R",
@@ -1929,7 +1929,7 @@
     {
       "no": "113",
       "name": "Ariados",
-      "market": 1.35,
+      "market": 0.89,
       "rh": false,
       "owned": true,
       "key": "113",
@@ -1947,7 +1947,7 @@
     {
       "no": "114",
       "name": "Murkrow",
-      "market": 1.05,
+      "market": 1.21,
       "rh": false,
       "owned": true,
       "key": "114",
@@ -2010,7 +2010,7 @@
     {
       "no": "117",
       "name": "Spiritomb",
-      "market": 0.47,
+      "market": 0.46,
       "rh": true,
       "owned": true,
       "key": "117R",
@@ -2046,7 +2046,7 @@
     {
       "no": "120",
       "name": "Darkrai",
-      "market": 0.82,
+      "market": 1.44,
       "rh": true,
       "owned": true,
       "key": "120R",
@@ -2055,7 +2055,7 @@
     {
       "no": "121",
       "name": "Inkay",
-      "market": 0.19,
+      "market": 0.29,
       "rh": false,
       "owned": true,
       "key": "121",
@@ -2100,7 +2100,7 @@
     {
       "no": "124",
       "name": "Radiant Steelix",
-      "market": 2.24,
+      "market": 2.99,
       "rh": false,
       "owned": true,
       "key": "124",
@@ -2172,7 +2172,7 @@
     {
       "no": "128",
       "name": "Magearna",
-      "market": 0.82,
+      "market": 1.15,
       "rh": true,
       "owned": true,
       "key": "128R",
@@ -2208,7 +2208,7 @@
     {
       "no": "132",
       "name": "Goomy",
-      "market": 0.34,
+      "market": 0.29,
       "rh": false,
       "owned": true,
       "key": "132",
@@ -2226,7 +2226,7 @@
     {
       "no": "133",
       "name": "Hisuian Sliggoo",
-      "market": 0.72,
+      "market": 0.57,
       "rh": false,
       "owned": true,
       "key": "133",
@@ -2244,7 +2244,7 @@
     {
       "no": "134",
       "name": "Hisuian Goodra",
-      "market": 3.09,
+      "market": 2.86,
       "rh": false,
       "owned": true,
       "key": "134",
@@ -2334,7 +2334,7 @@
     {
       "no": "140",
       "name": "Porygon",
-      "market": 0.91,
+      "market": 0.83,
       "rh": true,
       "owned": true,
       "key": "140R",
@@ -2415,7 +2415,7 @@
     {
       "no": "145",
       "name": "Ambipom",
-      "market": 0.14,
+      "market": 0.11,
       "rh": false,
       "owned": true,
       "key": "145",
@@ -2442,7 +2442,7 @@
     {
       "no": "147",
       "name": "Hisuian Zoroark VSTAR",
-      "market": 2.86,
+      "market": 2.85,
       "rh": false,
       "owned": true,
       "key": "147",
@@ -2622,7 +2622,7 @@
     {
       "no": "157",
       "name": "Fantina",
-      "market": 0.39,
+      "market": 0.57,
       "rh": true,
       "owned": true,
       "key": "157R",
@@ -2631,7 +2631,7 @@
     {
       "no": "158",
       "name": "Iscan",
-      "market": 0.16,
+      "market": 0.14,
       "rh": false,
       "owned": true,
       "key": "158",
@@ -2739,7 +2739,7 @@
     {
       "no": "164",
       "name": "Miss Fortune Sisters",
-      "market": 0.26,
+      "market": 0.2,
       "rh": false,
       "owned": true,
       "key": "164",
@@ -2775,7 +2775,7 @@
     {
       "no": "166",
       "name": "Riley",
-      "market": 0.17,
+      "market": 0.22,
       "rh": false,
       "owned": true,
       "key": "166",
@@ -2919,7 +2919,7 @@
     {
       "no": "176",
       "name": "Rotom V",
-      "market": 3.92,
+      "market": 3.95,
       "rh": false,
       "owned": true,
       "key": "176",
@@ -2928,7 +2928,7 @@
     {
       "no": "177",
       "name": "Rotom V",
-      "market": 32.18,
+      "market": 33.77,
       "rh": false,
       "owned": true,
       "key": "177",
@@ -2937,7 +2937,7 @@
     {
       "no": "178",
       "name": "Enamorus V",
-      "market": 3.39,
+      "market": 3.09,
       "rh": false,
       "owned": true,
       "key": "178",
@@ -2946,7 +2946,7 @@
     {
       "no": "179",
       "name": "Aerodactyl V",
-      "market": 4.5,
+      "market": 4.47,
       "rh": false,
       "owned": true,
       "key": "179",
@@ -3027,7 +3027,7 @@
     {
       "no": "188",
       "name": "Pidgeot V",
-      "market": 4.28,
+      "market": 4.31,
       "rh": false,
       "owned": true,
       "key": "188",
@@ -3045,7 +3045,7 @@
     {
       "no": "190",
       "name": "Colress's Experiment",
-      "market": 2.79,
+      "market": 2.83,
       "rh": false,
       "owned": true,
       "key": "190",
@@ -3090,7 +3090,7 @@
     {
       "no": "195",
       "name": "Thorton",
-      "market": 2.14,
+      "market": 1.91,
       "rh": false,
       "owned": true,
       "key": "195",
@@ -3144,7 +3144,7 @@
     {
       "no": "201",
       "name": "Giratina VSTAR",
-      "market": 37.16,
+      "market": 37.35,
       "rh": false,
       "owned": true,
       "key": "201",
@@ -3198,7 +3198,7 @@
     {
       "no": "207",
       "name": "Iscan",
-      "market": 5.22,
+      "market": 4.61,
       "rh": false,
       "owned": true,
       "key": "207",
@@ -3234,7 +3234,7 @@
     {
       "no": "211",
       "name": "Volo",
-      "market": 7.29,
+      "market": 7.17,
       "rh": false,
       "owned": true,
       "key": "211",
@@ -3252,7 +3252,7 @@
     {
       "no": "213",
       "name": "Hisuian Zoroark VSTAR",
-      "market": 8.87,
+      "market": 9.94,
       "rh": false,
       "owned": true,
       "key": "213",
@@ -3324,7 +3324,7 @@
     {
       "no": "TG04",
       "name": "Chandelure",
-      "market": 5.73,
+      "market": 5.52,
       "rh": false,
       "owned": true,
       "key": "TG04",
@@ -3333,7 +3333,7 @@
     {
       "no": "TG05",
       "name": "Pikachu",
-      "market": 54.97,
+      "market": 55.27,
       "rh": false,
       "owned": true,
       "key": "TG05",
@@ -3396,7 +3396,7 @@
     {
       "no": "TG12",
       "name": "Orbeetle V",
-      "market": 10.05,
+      "market": 9.84,
       "rh": false,
       "owned": true,
       "key": "TG12",
@@ -3414,7 +3414,7 @@
     {
       "no": "TG14",
       "name": "Centiskorch V",
-      "market": 7.89,
+      "market": 7.33,
       "rh": false,
       "owned": true,
       "key": "TG14",
@@ -3477,7 +3477,7 @@
     {
       "no": "TG21",
       "name": "Eternatus V",
-      "market": 8.22,
+      "market": 8.31,
       "rh": false,
       "owned": true,
       "key": "TG21",
@@ -3495,7 +3495,7 @@
     {
       "no": "TG23",
       "name": "Adventurer's Discovery",
-      "market": 5.46,
+      "market": 5.02,
       "rh": false,
       "owned": true,
       "key": "TG23",
@@ -3504,7 +3504,7 @@
     {
       "no": "TG24",
       "name": "Boss's Orders",
-      "market": 11.58,
+      "market": 11.73,
       "rh": false,
       "owned": true,
       "key": "TG24",

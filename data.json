@@ -903,7 +903,7 @@
     {
       "no": "052",
       "name": "Pikachu",
-      "market": 9.1,
+      "market": 9.3,
       "rh": true,
       "owned": false,
       "key": "052R",
@@ -1884,7 +1884,7 @@
     {
       "no": "110",
       "name": "Falinks",
-      "market": 0.61,
+      "market": 0.58,
       "rh": true,
       "owned": false,
       "key": "110R",
@@ -2379,7 +2379,7 @@
     {
       "no": "143",
       "name": "Snorlax",
-      "market": 4.69,
+      "market": 5.07,
       "rh": false,
       "owned": false,
       "key": "143",
@@ -2901,7 +2901,7 @@
     {
       "no": "174",
       "name": "Kyurem V",
-      "market": 4.57,
+      "market": 4.85,
       "rh": false,
       "owned": false,
       "key": "174",
@@ -2955,7 +2955,7 @@
     {
       "no": "180",
       "name": "Aerodactyl V",
-      "market": 238.03,
+      "market": 237.5,
       "rh": false,
       "owned": false,
       "key": "180",
@@ -3009,7 +3009,7 @@
     {
       "no": "186",
       "name": "Giratina V",
-      "market": 959.33,
+      "market": 1021.97,
       "rh": false,
       "owned": false,
       "key": "186",
@@ -3171,7 +3171,7 @@
     {
       "no": "204",
       "name": "Arezu",
-      "market": 5.78,
+      "market": 6.48,
       "rh": false,
       "owned": false,
       "key": "204",
@@ -3243,7 +3243,7 @@
     {
       "no": "212",
       "name": "Giratina VSTAR",
-      "market": 23.05,
+      "market": 25.16,
       "rh": false,
       "owned": false,
       "key": "212",

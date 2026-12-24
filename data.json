@@ -2730,7 +2730,7 @@
     {
       "no": "163",
       "name": "Mirage Gate",
-      "market": 0.58,
+      "market": 0.63,
       "rh": true,
       "owned": false,
       "key": "163R",
@@ -2901,7 +2901,7 @@
     {
       "no": "174",
       "name": "Kyurem V",
-      "market": 4.85,
+      "market": 4.59,
       "rh": false,
       "owned": false,
       "key": "174",
@@ -3054,7 +3054,7 @@
     {
       "no": "191",
       "name": "Fantina",
-      "market": 4.28,
+      "market": 3.92,
       "rh": false,
       "owned": false,
       "key": "191",
